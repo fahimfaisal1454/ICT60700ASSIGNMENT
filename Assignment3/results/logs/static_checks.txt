@@ -1,0 +1,33 @@
+Python 3.14.7 on Windows-10-10.0.19045-SP0
+SYNTAX OK  src/assignment3_experiments.py  (816 lines)
+SYNTAX OK  src/federated.py  (238 lines)
+SYNTAX OK  src/model.py  (198 lines)
+SYNTAX OK  src/oblivious_transfer.py  (268 lines)
+SYNTAX OK  src/preprocess.py  (193 lines)
+SYNTAX OK  src/zkp.py  (218 lines)
+SYNTAX OK  tests/security_audit.py  (384 lines)
+SYNTAX OK  tests/static_checks.py  (57 lines)
+SYNTAX OK  tests/test_fl_security.py  (124 lines)
+SYNTAX OK  tests/test_ot.py  (348 lines)
+SYNTAX OK  tests/test_zkp.py  (178 lines)
+All 11 source/test/check files compiled with builtins.compile (no syntax errors).
+torch==2.16.0+cpu
+numpy==2.5.4
+pandas==3.1.2
+scipy==1.18.1
+scikit-learn==1.10.0
+matplotlib==3.11.2
+wfdb==7.1.0
+cryptography==50.0.2 (AESGCM, ChaCha20Poly1305, HKDF imported)
+IMPORT OK  src/preprocess.py
+IMPORT OK  src/model.py
+IMPORT OK  src/federated.py
+IMPORT OK  src/zkp.py
+IMPORT OK  src/oblivious_transfer.py
+IMPORT OK  src/assignment3_experiments.py
+IMPORT OK  tests/static_checks.py
+IMPORT OK  tests/test_zkp.py
+IMPORT OK  tests/test_ot.py
+IMPORT OK  tests/test_fl_security.py
+IMPORT OK  tests/security_audit.py
+ALL SYNTAX AND IMPORT CHECKS PASSED

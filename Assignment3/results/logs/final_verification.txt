@@ -1,0 +1,108 @@
+=== FINAL VERIFICATION: ASSIGNMENT 3 ===
+
+[Metrics summary]
+plain: acc=0.801829, precision_macro=0.387339, precision_weighted=0.848873, recall_macro=0.491244, recall_weighted=0.801829, f1_macro=0.416386, f1_weighted=0.816266, roc_auc=0.844544, pr_auc=0.470525, total_time_s=516.944
+zkp: acc=0.801829, precision_macro=0.387339, precision_weighted=0.848873, recall_macro=0.491244, recall_weighted=0.801829, f1_macro=0.416386, f1_weighted=0.816266, roc_auc=0.844544, pr_auc=0.470525, total_time_s=540.929
+zkp_ot: acc=0.801829, precision_macro=0.387339, precision_weighted=0.848873, recall_macro=0.491244, recall_weighted=0.801829, f1_macro=0.416386, f1_weighted=0.816266, roc_auc=0.844544, pr_auc=0.470525, total_time_s=906.044
+
+[Cross-mode and Assignment 2 consistency]
+PASS - metrics plain==zkp 
+PASS - metrics plain==zkp_ot 
+PASS - plain matches Assignment2 IID metrics 
+PASS - zkp matches Assignment2 IID metrics 
+PASS - zkp_ot matches Assignment2 IID metrics 
+PASS - per-class numeric values plain==zkp 
+PASS - per-class numeric values plain==zkp_ot 
+PASS - confusion matrix values plain==zkp 
+PASS - confusion matrix values plain==zkp_ot 
+PASS - state_dict plain==zkp 
+PASS - state_dict plain==zkp_ot 
+PASS - state_dict plain == Assignment2 IID checkpoint 
+PASS - predictions plain==zkp 
+PASS - predictions plain==zkp_ot 
+
+[ZKP / attack rows]
+zkp: valid proofs=100 accepted=100 prove_mean_ms=99.725378 verify_mean_ms=145.279373 prove_total_s=9.972538 verify_total_s=14.527937
+zkp: attacks=80 rejected=80 types={'forged_proof': 20, 'modified_update': 20, 'tampered_commitment': 20, 'malformed_state': 20}
+PASS - zkp valid proofs 100/100 
+PASS - zkp attacks rejected 80/80 
+PASS - zkp summary rejection rate 1.0 
+zkp_ot: valid proofs=100 accepted=100 prove_mean_ms=99.329478 verify_mean_ms=156.488299 prove_total_s=9.932948 verify_total_s=15.648830
+zkp_ot: attacks=80 rejected=80 types={'forged_proof': 20, 'modified_update': 20, 'tampered_commitment': 20, 'malformed_state': 20}
+PASS - zkp_ot valid proofs 100/100 
+PASS - zkp_ot attacks rejected 80/80 
+PASS - zkp_ot summary rejection rate 1.0 
+
+[OT rows and accounting]
+rows=500 rounds=20 clients=5 unique_bytes=[88014] total_bytes=44007000 total_ms=302925.154 mean_ms=605.850 send_mean_ms=384.847 recv_mean_ms=221.003
+selected_slice_index_counts: {0: 100, 1: 100, 2: 100, 3: 100, 4: 100}
+PASS - OT rows=500 (5 clients x 5 slices x 20 rounds) 
+PASS - OT bytes per OT = 88,014 
+PASS - OT total bytes = 44,007,000 
+PASS - OT selected indices each 100 times 
+PASS - OT summary per-OT/client-round/total bytes match 
+PASS - OT overhead ratio 440070/86298 = 5.0994 
+
+[Experiment config preservation]
+PASS - config seed=42 
+PASS - config n_clients=5 
+PASS - config participation=1.0 
+PASS - config n_rounds=20 
+PASS - config local_epochs=2 
+PASS - config batch_size=256 
+PASS - config lr=0.0005 
+PASS - config weight_decay=0.001 
+PASS - config dropout=0.2 
+PASS - config val_frac=0.15 
+PASS - config n_classes=5 
+PASS - config class_weight_power=0.5 
+PASS - config ot_slices=5 
+PASS - config records AES-256-GCM + HKDF 
+
+[Security logs]
+category  total_trials  passed  failed  success_rate  tests
+     ZKP           120     120       0           1.0     12
+      OT           138     138       0           1.0     13
+     ALL           258     258       0           1.0     25
+PASS - unit log: Ran 24 tests ... OK 
+PASS - audit log: 258/258 all passed 
+PASS - audit summary 258/258 
+audit rows:
+category                                     test_name  trials  passed  success_rate
+      OT            aead_ciphertext_tampering_rejected      25      25           1.0
+      OT aead_invalid_nonce_malformed_package_rejected       5       5           1.0
+      OT       aead_wrong_key_and_aad_binding_rejected      25      25           1.0
+      OT                      communication_accounting       5       5           1.0
+      OT             correctness_all_selection_indices      25      25           1.0
+      OT                      malformed_input_rejected       6       6           1.0
+      OT              model_slice_exact_reconstruction       1       1           1.0
+      OT              model_slice_transfer_correctness       5       5           1.0
+      OT         receiver_privacy_toy_group_tv_lt_0.05       1       1           1.0
+      OT    receiver_privacy_view_valid_group_elements       5       5           1.0
+      OT       repeated_sessions_fresh_crypto_material       5       5           1.0
+      OT         sender_privacy_unchosen_not_recovered      25      25           1.0
+      OT             single_use_key_and_receiver_guard       5       5           1.0
+     ZKP                     forged_proof_attacker_key      10      10           1.0
+     ZKP                               forged_response      10      10           1.0
+     ZKP                malformed_state_structure_gate      10      10           1.0
+     ZKP                              modified_proof_r      10      10           1.0
+     ZKP                     modified_update_bn_buffer      10      10           1.0
+     ZKP                       modified_update_weights      10      10           1.0
+     ZKP                            stale_round_replay      10      10           1.0
+     ZKP                           tampered_commitment      10      10           1.0
+     ZKP                          tampered_round_claim      10      10           1.0
+     ZKP                            valid_honest_proof      10      10           1.0
+     ZKP                         wrong_client_identity      10      10           1.0
+     ZKP                              wrong_public_key      10      10           1.0
+PASS - static checks 11 files + imports passed 
+
+[Expected output files]
+PASS - all 40 expected output files exist 
+
+[README consistency]
+PASS - README contains all required protocol/results/reproduction tokens missing=[]
+PASS - README contains no stale experimental numbers stale=[]
+README size chars: 50923 lines: 532
+
+=== RESULT ===
+ALL FINAL VERIFICATION CHECKS PASSED

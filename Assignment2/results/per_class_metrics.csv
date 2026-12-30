@@ -1,0 +1,16 @@
+experiment,Experiment,class,precision,recall,f1,support
+iid,FL IID (FedAvg),N,0.958186,0.851462,0.901677,22607
+iid,FL IID (FedAvg),S,0.167683,0.235378,0.195846,701
+iid,FL IID (FedAvg),V,0.472727,0.959826,0.633465,1842
+iid,FL IID (FedAvg),F,0.042553,0.005348,0.009501,374
+iid,FL IID (FedAvg),Q,0.295547,0.404208,0.341441,1806
+noniid,FL Non-IID (FedAvg),N,0.917376,0.896315,0.906723,22607
+noniid,FL Non-IID (FedAvg),S,0.048035,0.015692,0.023656,701
+noniid,FL Non-IID (FedAvg),V,0.452637,0.936482,0.610295,1842
+noniid,FL Non-IID (FedAvg),F,0.122449,0.032086,0.050847,374
+noniid,FL Non-IID (FedAvg),Q,0.290761,0.177741,0.220619,1806
+centralized,Centralized,N,0.954620,0.874685,0.912906,22607
+centralized,Centralized,S,0.309244,0.262482,0.283951,701
+centralized,Centralized,V,0.669552,0.965798,0.790842,1842
+centralized,Centralized,F,0.233333,0.056150,0.090517,374
+centralized,Centralized,Q,0.389126,0.705426,0.501575,1806

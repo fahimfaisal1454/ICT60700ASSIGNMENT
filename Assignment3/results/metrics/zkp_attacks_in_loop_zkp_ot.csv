@@ -1,0 +1,81 @@
+round,client,attack_type,rejected,verify_ms,reason
+1,client_1,forged_proof,True,131.6059995442629,Schnorr response verification failed (forged proof)
+1,client_1,modified_update,True,34.5574002712965,commitment mismatch (update modified after proof)
+1,client_1,tampered_commitment,True,34.51799973845482,commitment mismatch (update modified after proof)
+1,client_1,malformed_state,True,0.015300698578357697,malformed state: state_dict keys mismatch
+2,client_1,forged_proof,True,182.8256007283926,Schnorr response verification failed (forged proof)
+2,client_1,modified_update,True,67.37599987536669,commitment mismatch (update modified after proof)
+2,client_1,tampered_commitment,True,54.44629956036806,commitment mismatch (update modified after proof)
+2,client_1,malformed_state,True,0.09009987115859985,malformed state: state_dict keys mismatch
+3,client_1,forged_proof,True,145.11189982295036,Schnorr response verification failed (forged proof)
+3,client_1,modified_update,True,40.389399975538254,commitment mismatch (update modified after proof)
+3,client_1,tampered_commitment,True,36.653999239206314,commitment mismatch (update modified after proof)
+3,client_1,malformed_state,True,0.01589953899383545,malformed state: state_dict keys mismatch
+4,client_1,forged_proof,True,132.41990003734827,Schnorr response verification failed (forged proof)
+4,client_1,modified_update,True,34.92880053818226,commitment mismatch (update modified after proof)
+4,client_1,tampered_commitment,True,36.141800694167614,commitment mismatch (update modified after proof)
+4,client_1,malformed_state,True,0.01309998333454132,malformed state: state_dict keys mismatch
+5,client_1,forged_proof,True,137.09209952503443,Schnorr response verification failed (forged proof)
+5,client_1,modified_update,True,34.737199544906616,commitment mismatch (update modified after proof)
+5,client_1,tampered_commitment,True,35.165099427103996,commitment mismatch (update modified after proof)
+5,client_1,malformed_state,True,0.015200115740299225,malformed state: state_dict keys mismatch
+6,client_1,forged_proof,True,134.63439978659153,Schnorr response verification failed (forged proof)
+6,client_1,modified_update,True,34.93089973926544,commitment mismatch (update modified after proof)
+6,client_1,tampered_commitment,True,34.77929998189211,commitment mismatch (update modified after proof)
+6,client_1,malformed_state,True,0.013600103557109833,malformed state: state_dict keys mismatch
+7,client_1,forged_proof,True,163.88920042663813,Schnorr response verification failed (forged proof)
+7,client_1,modified_update,True,43.13809983432293,commitment mismatch (update modified after proof)
+7,client_1,tampered_commitment,True,51.78810004144907,commitment mismatch (update modified after proof)
+7,client_1,malformed_state,True,0.020300038158893585,malformed state: state_dict keys mismatch
+8,client_1,forged_proof,True,153.93829997628927,Schnorr response verification failed (forged proof)
+8,client_1,modified_update,True,42.40390006452799,commitment mismatch (update modified after proof)
+8,client_1,tampered_commitment,True,42.73999948054552,commitment mismatch (update modified after proof)
+8,client_1,malformed_state,True,0.014599412679672241,malformed state: state_dict keys mismatch
+9,client_1,forged_proof,True,141.75500068813562,Schnorr response verification failed (forged proof)
+9,client_1,modified_update,True,37.21409942954779,commitment mismatch (update modified after proof)
+9,client_1,tampered_commitment,True,37.106700241565704,commitment mismatch (update modified after proof)
+9,client_1,malformed_state,True,0.015200115740299225,malformed state: state_dict keys mismatch
+10,client_1,forged_proof,True,163.73389959335327,Schnorr response verification failed (forged proof)
+10,client_1,modified_update,True,40.05310032516718,commitment mismatch (update modified after proof)
+10,client_1,tampered_commitment,True,38.17769978195429,commitment mismatch (update modified after proof)
+10,client_1,malformed_state,True,0.014299526810646057,malformed state: state_dict keys mismatch
+11,client_1,forged_proof,True,140.48780035227537,Schnorr response verification failed (forged proof)
+11,client_1,modified_update,True,37.71059960126877,commitment mismatch (update modified after proof)
+11,client_1,tampered_commitment,True,37.47279942035675,commitment mismatch (update modified after proof)
+11,client_1,malformed_state,True,0.015400350093841553,malformed state: state_dict keys mismatch
+12,client_1,forged_proof,True,140.4596995562315,Schnorr response verification failed (forged proof)
+12,client_1,modified_update,True,37.53919992595911,commitment mismatch (update modified after proof)
+12,client_1,tampered_commitment,True,37.47420012950897,commitment mismatch (update modified after proof)
+12,client_1,malformed_state,True,0.02389959990978241,malformed state: state_dict keys mismatch
+13,client_1,forged_proof,True,143.8033999875188,Schnorr response verification failed (forged proof)
+13,client_1,modified_update,True,36.57579980790615,commitment mismatch (update modified after proof)
+13,client_1,tampered_commitment,True,38.48379943519831,commitment mismatch (update modified after proof)
+13,client_1,malformed_state,True,0.05550030618906021,malformed state: state_dict keys mismatch
+14,client_1,forged_proof,True,141.66710060089827,Schnorr response verification failed (forged proof)
+14,client_1,modified_update,True,46.460799872875214,commitment mismatch (update modified after proof)
+14,client_1,tampered_commitment,True,43.51330082863569,commitment mismatch (update modified after proof)
+14,client_1,malformed_state,True,0.024300068616867065,malformed state: state_dict keys mismatch
+15,client_1,forged_proof,True,139.17599990963936,Schnorr response verification failed (forged proof)
+15,client_1,modified_update,True,35.81260051578283,commitment mismatch (update modified after proof)
+15,client_1,tampered_commitment,True,37.688800133764744,commitment mismatch (update modified after proof)
+15,client_1,malformed_state,True,0.013500452041625977,malformed state: state_dict keys mismatch
+16,client_1,forged_proof,True,141.19420014321804,Schnorr response verification failed (forged proof)
+16,client_1,modified_update,True,36.09189949929714,commitment mismatch (update modified after proof)
+16,client_1,tampered_commitment,True,36.601100116968155,commitment mismatch (update modified after proof)
+16,client_1,malformed_state,True,0.01380033791065216,malformed state: state_dict keys mismatch
+17,client_1,forged_proof,True,141.55800081789494,Schnorr response verification failed (forged proof)
+17,client_1,modified_update,True,35.851300694048405,commitment mismatch (update modified after proof)
+17,client_1,tampered_commitment,True,36.398899741470814,commitment mismatch (update modified after proof)
+17,client_1,malformed_state,True,0.016099773347377777,malformed state: state_dict keys mismatch
+18,client_1,forged_proof,True,138.1630003452301,Schnorr response verification failed (forged proof)
+18,client_1,modified_update,True,37.53169998526573,commitment mismatch (update modified after proof)
+18,client_1,tampered_commitment,True,37.53940016031265,commitment mismatch (update modified after proof)
+18,client_1,malformed_state,True,0.016099773347377777,malformed state: state_dict keys mismatch
+19,client_1,forged_proof,True,141.8932005763054,Schnorr response verification failed (forged proof)
+19,client_1,modified_update,True,37.968600168824196,commitment mismatch (update modified after proof)
+19,client_1,tampered_commitment,True,36.10939998179674,commitment mismatch (update modified after proof)
+19,client_1,malformed_state,True,0.015599653124809265,malformed state: state_dict keys mismatch
+20,client_1,forged_proof,True,145.9649996832013,Schnorr response verification failed (forged proof)
+20,client_1,modified_update,True,37.24220022559166,commitment mismatch (update modified after proof)
+20,client_1,tampered_commitment,True,36.69309988617897,commitment mismatch (update modified after proof)
+20,client_1,malformed_state,True,0.015599653124809265,malformed state: state_dict keys mismatch

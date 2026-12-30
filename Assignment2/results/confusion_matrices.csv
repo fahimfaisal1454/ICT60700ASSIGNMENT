@@ -1,0 +1,16 @@
+experiment,Experiment,true_class,pred_N,pred_S,pred_V,pred_F,pred_Q
+iid,FL IID (FedAvg),N,19249,792,875,41,1650
+iid,FL IID (FedAvg),S,449,165,1,0,86
+iid,FL IID (FedAvg),V,48,22,1768,1,3
+iid,FL IID (FedAvg),F,219,1,151,2,1
+iid,FL IID (FedAvg),Q,124,4,945,3,730
+noniid,FL Non-IID (FedAvg),N,20263,218,1293,81,752
+noniid,FL Non-IID (FedAvg),S,663,11,2,0,25
+noniid,FL Non-IID (FedAvg),V,109,0,1725,2,6
+noniid,FL Non-IID (FedAvg),F,231,0,131,12,0
+noniid,FL Non-IID (FedAvg),Q,822,0,660,3,321
+centralized,Centralized,N,19774,394,472,64,1903
+centralized,Centralized,S,423,184,1,0,93
+centralized,Centralized,V,41,15,1779,3,4
+centralized,Centralized,F,227,2,124,21,0
+centralized,Centralized,Q,249,0,281,2,1274

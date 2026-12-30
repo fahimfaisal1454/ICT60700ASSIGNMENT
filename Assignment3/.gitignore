@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Raw PhysioNet MIT-BIH dataset (~104 MB; reused from Assignment 2, not tracked)
+mit-bih-arrhythmia-database-1.0.0/
+
+# Large generated cache (reproducible with: python src/preprocess.py)
+processed/beats.npz
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,41 @@
+Running structured ZKP security audit...
+  ZKP audit trials completed in 12.5s
+Running structured OT security audit...
+  OT audit trials completed in 82.5s
+
+=== SECURITY TEST DETAIL ===
+category                                     test_name expectation  trials  passed  success_rate
+      OT            aead_ciphertext_tampering_rejected      reject      25      25           1.0
+      OT aead_invalid_nonce_malformed_package_rejected      reject       5       5           1.0
+      OT       aead_wrong_key_and_aad_binding_rejected      reject      25      25           1.0
+      OT                      communication_accounting      accept       5       5           1.0
+      OT             correctness_all_selection_indices      accept      25      25           1.0
+      OT                      malformed_input_rejected      reject       6       6           1.0
+      OT              model_slice_exact_reconstruction      accept       1       1           1.0
+      OT              model_slice_transfer_correctness      accept       5       5           1.0
+      OT         receiver_privacy_toy_group_tv_lt_0.05      accept       1       1           1.0
+      OT    receiver_privacy_view_valid_group_elements      accept       5       5           1.0
+      OT       repeated_sessions_fresh_crypto_material      accept       5       5           1.0
+      OT         sender_privacy_unchosen_not_recovered      accept      25      25           1.0
+      OT             single_use_key_and_receiver_guard      reject       5       5           1.0
+     ZKP                     forged_proof_attacker_key      reject      10      10           1.0
+     ZKP                               forged_response      reject      10      10           1.0
+     ZKP                malformed_state_structure_gate      reject      10      10           1.0
+     ZKP                              modified_proof_r      reject      10      10           1.0
+     ZKP                     modified_update_bn_buffer      reject      10      10           1.0
+     ZKP                       modified_update_weights      reject      10      10           1.0
+     ZKP                            stale_round_replay      reject      10      10           1.0
+     ZKP                           tampered_commitment      reject      10      10           1.0
+     ZKP                          tampered_round_claim      reject      10      10           1.0
+     ZKP                            valid_honest_proof      accept      10      10           1.0
+     ZKP                         wrong_client_identity      reject      10      10           1.0
+     ZKP                              wrong_public_key      reject      10      10           1.0
+
+=== SECURITY AUDIT SUMMARY ===
+category  total_trials  passed  failed  success_rate  tests
+     ZKP           120     120       0           1.0     12
+      OT           138     138       0           1.0     13
+     ALL           258     258       0           1.0     25
+
+Toy-group receiver-privacy max total-variation distance = 0.0317
+Audit written to: F:\Msc KUET 2026\First Semester July 2026\Courses July 2026\(ICT 6700 )Special Study in Information and Communication Technology (Federated AI Security for Healthcare)\Assignment\Assignment3\results\security_tests

@@ -1,0 +1,4 @@
+experiment,Experiment,accuracy,precision_macro,precision_weighted,recall_macro,recall_weighted,f1_macro,f1_weighted,roc_auc_macro,pr_auc_macro,n_params,train_time_min
+iid,FL IID (FedAvg),0.801829,0.387339,0.848873,0.491244,0.801829,0.416386,0.816266,0.844544,0.470525,20981,13.230000
+noniid,FL Non-IID (FedAvg),0.817124,0.366252,0.811469,0.411663,0.817124,0.362428,0.807043,0.836636,0.467387,20981,8.470000
+centralized,Centralized,0.842737,0.511175,0.871614,0.572908,0.842737,0.515958,0.850111,0.873543,0.513767,20981,9.070000

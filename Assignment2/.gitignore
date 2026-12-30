@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Original dataset (~104 MB, downloaded separately from PhysioNet)
+mit-bih-arrhythmia-database-1.0.0/
+
+# Large generated cache (reproducible with: python src/preprocess.py)
+processed/beats.npz
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

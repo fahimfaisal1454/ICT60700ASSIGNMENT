@@ -1,0 +1,32 @@
+test_01_state_dict_structure_validation (test_fl_security.TestFLSecurityIntegration.test_01_state_dict_structure_validation) ... ok
+test_02_all_configurations_share_identical_fl_math (test_fl_security.TestFLSecurityIntegration.test_02_all_configurations_share_identical_fl_math) ... ok
+test_03_only_valid_updates_accepted_and_attacks_rejected (test_fl_security.TestFLSecurityIntegration.test_03_only_valid_updates_accepted_and_attacks_rejected) ... ok
+test_04_ot_transfers_and_overhead_accounting (test_fl_security.TestFLSecurityIntegration.test_04_ot_transfers_and_overhead_accounting) ... ok
+test_aead_authenticated_encryption_roundtrip (test_ot.TestObliviousTransfer.test_aead_authenticated_encryption_roundtrip) ... ok
+test_aead_tampering_wrong_key_and_wrong_aad_rejected (test_ot.TestObliviousTransfer.test_aead_tampering_wrong_key_and_wrong_aad_rejected) ... ok
+test_all_selection_indices_correct (test_ot.TestObliviousTransfer.test_all_selection_indices_correct) ... ok
+test_invalid_nonces_and_malformed_aead_parameters_rejected (test_ot.TestObliviousTransfer.test_invalid_nonces_and_malformed_aead_parameters_rejected) ... ok
+test_key_agreement_and_sender_privacy (test_ot.TestObliviousTransfer.test_key_agreement_and_sender_privacy) ... ok
+test_malformed_inputs_rejected (test_ot.TestObliviousTransfer.test_malformed_inputs_rejected) ... ok
+test_model_slices_transfer_and_exact_reconstruction (test_ot.TestObliviousTransfer.test_model_slices_transfer_and_exact_reconstruction) ... ok
+test_ot_ciphertext_tampering_and_aad_binding_rejected (test_ot.TestObliviousTransfer.test_ot_ciphertext_tampering_and_aad_binding_rejected) ... ok
+test_ot_repeated_sessions_do_not_reuse_cryptographic_material (test_ot.TestObliviousTransfer.test_ot_repeated_sessions_do_not_reuse_cryptographic_material) ... ok
+test_receiver_message_is_valid_and_choice_independent_in_real_group (test_ot.TestObliviousTransfer.test_receiver_message_is_valid_and_choice_independent_in_real_group) ... ok
+test_receiver_privacy_toy_group_statistical (test_ot.TestObliviousTransfer.test_receiver_privacy_toy_group_statistical)
+Sender's view B has (empirically) the same distribution for choice 0 and 1. ... ok
+test_commitment_binding_fields (test_zkp.TestSchnorrZKP.test_commitment_binding_fields) ... ok
+test_commitment_is_canonical_and_deterministic (test_zkp.TestSchnorrZKP.test_commitment_is_canonical_and_deterministic) ... ok
+test_csprng_nonces_are_unique_and_valid (test_zkp.TestSchnorrZKP.test_csprng_nonces_are_unique_and_valid) ... ok
+test_forged_proofs_rejected (test_zkp.TestSchnorrZKP.test_forged_proofs_rejected) ... ok
+test_group_parameters_are_safe_prime_subgroup (test_zkp.TestSchnorrZKP.test_group_parameters_are_safe_prime_subgroup) ... ok
+test_honest_fiat_shamir_proof_verifies (test_zkp.TestSchnorrZKP.test_honest_fiat_shamir_proof_verifies) ... ok
+test_honest_interactive_sigma_protocol (test_zkp.TestSchnorrZKP.test_honest_interactive_sigma_protocol) ... ok
+test_malformed_proof_objects_handled (test_zkp.TestSchnorrZKP.test_malformed_proof_objects_handled) ... ok
+test_modified_model_update_rejected (test_zkp.TestSchnorrZKP.test_modified_model_update_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 53.778s
+
+OK
+
+[wall time: 63.0 s]
