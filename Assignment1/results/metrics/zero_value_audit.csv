@@ -1,0 +1,6 @@
+feature,zero_count,zero_proportion,min_observed,treatment
+Glucose,0,0.000000,44.000000,zero treated as missing -> training-fitted median imputation
+BloodPressure,0,0.000000,24.000000,zero treated as missing -> training-fitted median imputation
+SkinThickness,0,0.000000,7.000000,zero treated as missing -> training-fitted median imputation
+Insulin,0,0.000000,14.000000,zero treated as missing -> training-fitted median imputation
+BMI,0,0.000000,18.200000,zero treated as missing -> training-fitted median imputation

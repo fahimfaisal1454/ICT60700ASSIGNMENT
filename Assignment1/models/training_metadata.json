@@ -1,0 +1,70 @@
+{
+  "dataset_file": "diabetes Dataset.csv",
+  "random_seed": 42,
+  "test_size": 0.2,
+  "stratified_split": true,
+  "n_total": 768,
+  "n_train": 614,
+  "n_test": 154,
+  "train_class_counts": {
+    "0": 400,
+    "1": 214
+  },
+  "test_class_counts": {
+    "0": 100,
+    "1": 54
+  },
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "model_file": "logistic_regression.joblib",
+      "uses_scaling": true,
+      "preprocessor_steps": [
+        "zero_as_missing",
+        "median_imputer",
+        "standard_scaler"
+      ],
+      "hyperparameters": {
+        "solver": "lbfgs",
+        "alpha": 1.0,
+        "max_iter": 5000,
+        "random_state": 42
+      },
+      "train_time_s": 0.022222300060093403
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "model_file": "random_forest.joblib",
+      "uses_scaling": false,
+      "preprocessor_steps": [
+        "zero_as_missing",
+        "median_imputer"
+      ],
+      "hyperparameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "train_time_s": 1.04198809992522
+    },
+    "svm": {
+      "display_name": "SVM (RBF)",
+      "model_file": "svm.joblib",
+      "uses_scaling": true,
+      "preprocessor_steps": [
+        "zero_as_missing",
+        "median_imputer",
+        "standard_scaler"
+      ],
+      "hyperparameters": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale",
+        "probability_calibration": "disabled (decision_function score used for ROC-AUC)",
+        "random_state": 42
+      },
+      "train_time_s": 0.027041299268603325
+    }
+  }
+}

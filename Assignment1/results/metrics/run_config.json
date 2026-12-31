@@ -1,0 +1,111 @@
+{
+  "assignment": "Assignment 1 - Disease Prediction Using Machine Learning",
+  "dataset_file": "diabetes Dataset.csv",
+  "target_column": "Outcome",
+  "positive_class": 1,
+  "feature_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "medical_features_where_zero_is_missing": [
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI"
+  ],
+  "random_seed": 42,
+  "test_size": 0.2,
+  "train_test_split": "train_test_split(..., stratify=y, random_state=42)",
+  "preprocessing": {
+    "zero_to_missing": "ZeroAsMissingTransformer on medical features",
+    "imputation": "SimpleImputer(strategy='median') fitted on training split only",
+    "scaling": "StandardScaler for Logistic Regression and SVM; not used for Random Forest"
+  },
+  "n_total": 768,
+  "n_train": 614,
+  "n_test": 154,
+  "train_class_counts": {
+    "0": 400,
+    "1": 214
+  },
+  "test_class_counts": {
+    "0": 100,
+    "1": 54
+  },
+  "models": {
+    "logistic_regression": {
+      "display_name": "Logistic Regression",
+      "model_class": "LogisticRegression",
+      "preprocessor_steps": [
+        "zero_as_missing",
+        "median_imputer",
+        "standard_scaler"
+      ],
+      "uses_scaling": true,
+      "hyperparameters": {
+        "solver": "lbfgs",
+        "alpha": 1.0,
+        "max_iter": 5000,
+        "random_state": 42
+      }
+    },
+    "random_forest": {
+      "display_name": "Random Forest",
+      "model_class": "RandomForestClassifier",
+      "preprocessor_steps": [
+        "zero_as_missing",
+        "median_imputer"
+      ],
+      "uses_scaling": false,
+      "hyperparameters": {
+        "n_estimators": 300,
+        "max_features": "sqrt",
+        "random_state": 42,
+        "n_jobs": 1
+      }
+    },
+    "svm": {
+      "display_name": "SVM (RBF)",
+      "model_class": "SVC",
+      "preprocessor_steps": [
+        "zero_as_missing",
+        "median_imputer",
+        "standard_scaler"
+      ],
+      "uses_scaling": true,
+      "hyperparameters": {
+        "kernel": "rbf",
+        "C": 1.0,
+        "gamma": "scale",
+        "probability_calibration": "disabled (decision_function score used for ROC-AUC)",
+        "random_state": 42
+      }
+    }
+  },
+  "evaluation": {
+    "positive_class_metrics": [
+      "accuracy",
+      "precision",
+      "recall",
+      "f1_score",
+      "roc_auc"
+    ],
+    "best_model_criterion": "Highest positive-class F1-score; tie-breakers: ROC-AUC, accuracy."
+  },
+  "environment": {
+    "python": "3.14.7",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.5.4",
+    "pandas": "3.1.2",
+    "scikit_learn": "1.10.0",
+    "matplotlib": "3.11.2",
+    "joblib": "1.6.0"
+  }
+}

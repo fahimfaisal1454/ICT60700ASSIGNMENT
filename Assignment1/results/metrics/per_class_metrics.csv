@@ -1,0 +1,13 @@
+model_key,model,class_or_average,precision,recall,f1_score,support
+logistic_regression,Logistic Regression,No Diabetes (0),0.766990,0.790000,0.778325,100.000000
+logistic_regression,Logistic Regression,Diabetes (1),0.588235,0.555556,0.571429,54.000000
+logistic_regression,Logistic Regression,macro avg,0.677613,0.672778,0.674877,154.000000
+logistic_regression,Logistic Regression,weighted avg,0.704310,0.707792,0.705777,154.000000
+random_forest,Random Forest,No Diabetes (0),0.882353,0.900000,0.891089,100.000000
+random_forest,Random Forest,Diabetes (1),0.807692,0.777778,0.792453,54.000000
+random_forest,Random Forest,macro avg,0.845023,0.838889,0.841771,154.000000
+random_forest,Random Forest,weighted avg,0.856173,0.857143,0.856502,154.000000
+svm,SVM (RBF),No Diabetes (0),0.878788,0.870000,0.874372,100.000000
+svm,SVM (RBF),Diabetes (1),0.763636,0.777778,0.770642,54.000000
+svm,SVM (RBF),macro avg,0.821212,0.823889,0.822507,154.000000
+svm,SVM (RBF),weighted avg,0.838410,0.837662,0.837999,154.000000

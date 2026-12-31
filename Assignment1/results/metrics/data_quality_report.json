@@ -1,0 +1,171 @@
+{
+  "dataset_file": "diabetes Dataset.csv",
+  "n_rows": 768,
+  "n_columns": 9,
+  "columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age",
+    "Outcome"
+  ],
+  "feature_columns": [
+    "Pregnancies",
+    "Glucose",
+    "BloodPressure",
+    "SkinThickness",
+    "Insulin",
+    "BMI",
+    "DiabetesPedigreeFunction",
+    "Age"
+  ],
+  "target_column": "Outcome",
+  "dtypes": {
+    "Pregnancies": "int64",
+    "Glucose": "int64",
+    "BloodPressure": "float64",
+    "SkinThickness": "int64",
+    "Insulin": "float64",
+    "BMI": "float64",
+    "DiabetesPedigreeFunction": "float64",
+    "Age": "int64",
+    "Outcome": "int64"
+  },
+  "missing_values": {
+    "Pregnancies": 0,
+    "Glucose": 0,
+    "BloodPressure": 0,
+    "SkinThickness": 0,
+    "Insulin": 0,
+    "BMI": 0,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 0,
+    "Outcome": 0
+  },
+  "total_missing_values": 0,
+  "duplicate_rows": 0,
+  "class_distribution": {
+    "0": 500,
+    "1": 268
+  },
+  "class_proportions": {
+    "0": 0.6510416666666666,
+    "1": 0.3489583333333333
+  },
+  "target_values": [
+    0,
+    1
+  ],
+  "zero_counts_medical_features": {
+    "Glucose": 0,
+    "BloodPressure": 0,
+    "SkinThickness": 0,
+    "Insulin": 0,
+    "BMI": 0
+  },
+  "zero_proportions_medical_features": {
+    "Glucose": 0.0,
+    "BloodPressure": 0.0,
+    "SkinThickness": 0.0,
+    "Insulin": 0.0,
+    "BMI": 0.0
+  },
+  "pregnancies_zero_count": 111,
+  "pregnancies_zero_note": "Pregnancies == 0 is a valid count and is kept unchanged.",
+  "negative_value_counts": {
+    "Pregnancies": 0,
+    "Glucose": 0,
+    "BloodPressure": 0,
+    "SkinThickness": 0,
+    "Insulin": 0,
+    "BMI": 0,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 0
+  },
+  "nonfinite_value_counts": {
+    "Pregnancies": 0,
+    "Glucose": 0,
+    "BloodPressure": 0,
+    "SkinThickness": 0,
+    "Insulin": 0,
+    "BMI": 0,
+    "DiabetesPedigreeFunction": 0,
+    "Age": 0,
+    "Outcome": 0
+  },
+  "feature_ranges": {
+    "Pregnancies": {
+      "min": 0.0,
+      "max": 17.0,
+      "mean": 3.8450520833333335,
+      "median": 3.0
+    },
+    "Glucose": {
+      "min": 44.0,
+      "max": 199.0,
+      "mean": 121.67708333333333,
+      "median": 117.0
+    },
+    "BloodPressure": {
+      "min": 24.0,
+      "max": 122.0,
+      "mean": 72.38932291666667,
+      "median": 72.0
+    },
+    "SkinThickness": {
+      "min": 7.0,
+      "max": 99.0,
+      "mean": 29.08984375,
+      "median": 28.0
+    },
+    "Insulin": {
+      "min": 14.0,
+      "max": 846.0,
+      "mean": 141.75390625,
+      "median": 102.5
+    },
+    "BMI": {
+      "min": 18.2,
+      "max": 67.1,
+      "mean": 32.434635416666666,
+      "median": 32.05
+    },
+    "DiabetesPedigreeFunction": {
+      "min": 0.078,
+      "max": 2.42,
+      "mean": 0.47187630208333325,
+      "median": 0.3725
+    },
+    "Age": {
+      "min": 21.0,
+      "max": 81.0,
+      "mean": 33.240885416666664,
+      "median": 29.0
+    },
+    "Outcome": {
+      "min": 0.0,
+      "max": 1.0,
+      "mean": 0.3489583333333333,
+      "median": 0.0
+    }
+  },
+  "zero_handling_decision": "For Glucose, BloodPressure, SkinThickness, Insulin and BMI, 0 is treated as missing because zero is not a plausible physiological measurement. ZeroAsMissingTransformer converts such zeros to NaN, SimpleImputer replaces them with the median learned on the training split, and Random Forest uses the imputed unscaled features while Logistic Regression and SVM add StandardScaler. Pregnancies == 0 is valid and Outcome == 0 is the negative class.",
+  "zero_notes": [
+    "Glucose: 0 zeros observed; zeros would still be treated as missing and imputed with the training-split median if present.",
+    "BloodPressure: 0 zeros observed; zeros would still be treated as missing and imputed with the training-split median if present.",
+    "SkinThickness: 0 zeros observed; zeros would still be treated as missing and imputed with the training-split median if present.",
+    "Insulin: 0 zeros observed; zeros would still be treated as missing and imputed with the training-split median if present.",
+    "BMI: 0 zeros observed; zeros would still be treated as missing and imputed with the training-split median if present."
+  ],
+  "invalid_value_summary": {
+    "missing_or_nonfinite_total": 0,
+    "negative_feature_values_total": 0,
+    "zero_medical_values_total": 0,
+    "duplicate_rows": 0,
+    "other_invalid_values_observed": false
+  }
+}
